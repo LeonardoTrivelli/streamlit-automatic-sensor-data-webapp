@@ -1,0 +1,14 @@
+# Use the official MySQL image as base
+FROM mysql:8.0
+
+# Set the timezone (optional)
+ENV TZ=UTC
+
+# Copy custom MySQL configuration if needed
+# COPY my.cnf /etc/mysql/conf.d/
+
+# Expose MySQL port
+EXPOSE 3306
+
+# The official MySQL image already has the correct CMD
+# CMD ["mysqld"]
